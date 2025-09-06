@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Layout Example</title>
+  <style>
+    body {
+      background: #f8f6e4; /* light background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .container {
+      display: grid;
+      gap: 20px;
+      width: 90%;
+      max-width: 1200px;
+      grid-template-areas:
+        "header header header"
+        "sidebar content content"
+        "sidebar content2 content2"
+        "sidebar content3 content3"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 2fr;
+    }
+
+    .header {
+      grid-area: header;
+      background: #a7a77b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+    }
+    .header .left,
+    .header .right {
+      background: #444434;
+      width: 60px;
+      height: 40px;
+    }
+
+    .sidebar {
+      grid-area: sidebar;
+      background: #a7a77b;
+      min-height: 400px;
+    }
+
+    .content {
+      grid-area: content;
+      background: #a7a77b;
+      height: 90px;
+    }
+
+    .content2 {
+      grid-area: content2;
+      background: #a7a77b;
+      height: 120px;
+    }
+
+    .content3 {
+      grid-area: content3;
+      background: #a7a77b;
+      height: 120px;
+    }
+
+    .footer {
+      grid-area: footer;
+      background: #a7a77b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+    }
+    .footer .block {
+      background: #444434;
+      width: 40px;
+      height: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="left"></div>
+      <div class="right"></div>
+    </div>
+    <div class="sidebar"></div>
+    <div class="content"></div>
+    <div class="content2"></div>
+    <div class="content3"></div>
+    <div class="footer">
+      <div class="block"></div>
+      <div class="block"></div>
+      <div class="block"></div>
+    </div>
+  </div>
+</body>
+</html>
